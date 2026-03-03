@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binuza - Creative Business Solutions</title>
+    <link rel="shortcut icon" href="./assets/images/black-logo.svg" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    
+<!-- ✅ 2. Icons & Fonts -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Bootstrap (for responsive grid & components) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- WhatsApp Style Loader -->
+<div id="loader">
+    <div class="typing-indicator">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<!-- ============ HEADER SECTION START ============ -->
+    <header class="main-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="./assets/images/black-logo.svg" alt="Binuza Logo" class="logo">
+      </a>
+
+      <!-- Desktop Navigation (Center) -->
+      <div class="desktop-nav d-none d-lg-block">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#clients">Our Clients</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Right Icons -->
+      <div class="header-icons d-flex align-items-center">
+        <!-- Search Icon (Desktop only) -->
+        <button type="button" class="search-btn icon-btn" id="searchToggle">
+    <i class="fas fa-search"></i>
+        </button>
+            <!-- hamburger is here  -->
+        <button class="menu-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
+         <i class="fas fa-bars"></i> 
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+    <div class="search-modal-content">
+        <button class="search-close" id="searchClose">&times;</button>
+        <h3>What are you looking for?</h3>
+        <form class="search-form" action="#" method="get">
+            <input type="text" placeholder="Search..." name="s" autocomplete="off">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+    </div>
+</div>
+
+         <!-- ============ MOBILE MENU (Bootstrap Offcanvas) ============ -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+    <!-- White Logo for Mobile Menu -->
+    <a class="navbar-brand" href="#">
+      <img src="./assets/images/white-logo.svg" alt="Binuza Logo" height="35">
+    </a>
+    <button style="color: white;" type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  
+  <div class="offcanvas-body">
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav mb-4">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#home" data-bs-dismiss="offcanvas">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about" data-bs-dismiss="offcanvas">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services" data-bs-dismiss="offcanvas">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team" data-bs-dismiss="offcanvas">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio" data-bs-dismiss="offcanvas">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#clients" data-bs-dismiss="offcanvas">Our Clients</a></li>
+        <li class="nav-item"><a class="nav-link" href="#blog" data-bs-dismiss="offcanvas">Blog</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contact Info -->
+    <div class="mobile-contact mt-4 pt-4 border-top">
+      <div class="contact-info mb-4">
+        <p class="mb-2">
+          <i class="fas fa-map-marker-alt me-2"></i> 
+          District Khyber, Peshawar, Pakistan.
+        </p>
+        <p class="mb-2">
+          <i class="fas fa-envelope me-2"></i> 
+          rahatullah.dev@gmail.com
+        </p>
+        <p class="mb-0">
+          <i class="fas fa-clock me-2"></i> 
+          Mon – Fri, 7 am – 5 pm
+        </p>
+      </div>
+      
+      <!-- Social Icons -->
+      <div class="mobile-social d-flex gap-3">
+        <a href="https://www.facebook.com/CodeWithRahat?mibextid=ZbWKwL" target="_blank" rel="noopener"  class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter" target="_blank" rel="noopener" ></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram" target="_blank" rel="noopener" ></i></a>
+        <a href="https://www.linkedin.com/in/rahat-ullah-a0675a297" target="_blank" rel="noopener"  class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+    </div>
+
+<main>
+        <!--   =========== HERO SECTION START ============ -->
+    <section class="hero-section hero-2 bg-cover d-flex align-items-center"
+    style="background: url('./assets/images/hero-bg-2.jpg.jpeg') center center / cover no-repeat;" id="home">
+    <!-- Decorative Shapes -->
+    <div class="hero-shape float-bob-y">
+      <img src="./assets/images/hero-shape-2.png" alt="shape">
+    </div>
+    <div class="hero-shape-2 float-bob-y">
+      <img src="./assets/images/hero-shape-3.png" alt="shape">
+    </div>
+
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Hero Text / Content -->
+        <div class="col-lg-6 col-md-12">
+          <div class="hero-content">
+            <h1 class="hero-title">We Make The Most Creative Business Solution</h1>
+            <p class="hero-subtitle">
+              Our mission is to provide innovative solutions that drive growth, efficiency, and lasting success. From
+              strategic planning way.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hero Image / Illustration -->
+        <div class="col-lg-6 col-md-12 text-center mt-5 mt-lg-0">
+          <div class="hero-image position-relative">
+            <img src="./assets/images/hero-image-2.png" alt="hero illustration" class="img-fluid">
+
+            <div class="box-shape-1 float-bob-y">
+              <img src="./assets/images/box-shape-1.png" alt="box">
+            </div>
+            <div class="box-shape-2 float-bob-y">
+              <img src="./assets/images/box-shape-2.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        
+      </div>
+    </div>
+    </section>
+
+         <!-- ============ ABOUT SECTION START ============ -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Column: Images -->
+                <div class="col-lg-6">
+                    <div class="about-images-wrapper">
+                        <!-- Main Image with Counter Overlay -->
+                        <div class="about-image-main">
+                            <img src="assets/images/about-1.png" alt="Team Meeting" class="img-fluid">
+                            
+                            <!-- Counter Box -->
+                            <div class="counter-box">
+                                <h3 class="counter-number" data-count="78">78%</h3>
+                                <p class="counter-label">Data Investment</p>
+                            </div>
+                            
+                            <!-- Decorative Element -->
+                            <div class="about-shape shape-1">
+                                
+                            </div>
+                        </div>
+                        
+                        <!-- Secondary Image -->
+                        <div class="about-image-secondary">
+                            <img src="assets/images/about-2.webp" alt="Office Discussion" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Content -->
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <!-- Section Tag -->
+                        <div class="section-tag">
+                            <span class="tag-dot"></span>
+                            <span>About Our Company</span>
+                        </div>
+                        
+                        <!-- Main Heading -->
+                        <h2 class="section-title">
+                            Tailored Solutions, Proven Results, & Exceptional Service
+                        </h2>
+                        
+                        <!-- Feature Boxes -->
+                        <div class="feature-boxes">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <img src="assets/images/about-icon-1.svg" alt="Consulting">
+                                </div>
+                                <div class="feature-text">
+                                    <h4>Arfito Is a Leading 
+                                    IT Consulting Firm</h4>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <img src="assets/images/about-icon-2.svg" alt="Mission">
+                                </div>
+                                <div class="feature-text">
+                                    <h4>Our Mission is to 
+                                    Empower Businesses </h4>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Divider -->
+                        <div class="divider"></div>
+                        
+                        <!-- Description -->
+                        <p class="about-description">
+                            At binuza, we specialize in providing forward-thinking IT solutions designed to drive business growth and success. Our expert team leverages the latest technologies and industry for your any solutions.
+                        </p>
+                        
+                        <!-- CTA Button -->
+                        <a href="#contact" class="btn-primary">
+                            More About Us
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        
+                        <!-- Clients Section -->
+                        <div class="clients-section">
+                            <div class="clients-avatars">
+                                <div class="avatar-group">
+                                    <img src="./assets/images/Avatar.png" alt="Client">
+                                </div>
+                            </div>
+                            <div class="clients-text">
+                                <p>Join Our <span class="highlight-text">50,503+</span> Satisfied Clients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Shape -->
+        <div class="about-bg-shape">
+            <img src="assets/images/about-bg-shape.svg" alt="Background Shape">
+        </div>
+    </section>
+
+         <!-- ============ PARTNERS SECTION START ============ -->
+    <section class="partners-section">
+        <div class="container">
+            <!-- Section Intro -->
+            <div class="partners-intro text-center">
+                <p class="partners-tagline">
+                    Join Hands with Our Trusted Partners to Discover Exclusive Travel Experiences,<br>
+                    Unmatched Comfort, and Seamless Journeys Worldwide
+                </p>
+            </div>
+
+            <!-- Logo Marquee -->
+            <div class="partners-marquee">
+                <div class="marquee-track">
+                    <!-- First Set of Logos -->
+                    <div class="marquee-group">
+                        <div class="logo-item">
+                            <img src="assets/images/01.png" alt="Partner 1">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/02.png" alt="Partner 2">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/03.png" alt="Partner 3">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/04.png" alt="Partner 4">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/05.png" alt="Partner 5">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/06.png" alt="Partner 6">
+                        </div>
+                    </div>
+                    
+                    <!-- Duplicate Set for Seamless Loop -->
+                    <div class="marquee-group" aria-hidden="true">
+                        <div class="logo-item">
+                            <img src="assets/images/01.png" alt="Partner 1">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/02.png" alt="Partner 2">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/03.png" alt="Partner 3">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/04.png" alt="Partner 4">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/05.png" alt="Partner 5">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/images/06.png" alt="Partner 6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="partners-stats">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-count="250">0</h3>
+                            <p class="stat-label">Global Partners</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-count="500">0</h3>
+                            <p class="stat-label">Projects Done</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-count="98">0</h3>
+                            <p class="stat-label">Client Satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-count="15">0</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Elements -->
+        <!-- <div class="partners-bg-shape shape-1">
+            <img src="assets/images/box-shape-1.png" alt="Shape">
+        </div>
+        <div class="partners-bg-shape shape-2">
+            <img src="assets/images/partners-shape-2.svg" alt="Shape">
+        </div> -->
+    </section>
+
+         <!-- ============ SERVICES SECTION START ============ -->
+  <section class="services-section" id="services">
+    <div id="section-tag">
+  <span>Our Services</span>
+    </div>
+    
+    <!-- Main Heading -->
+    <h2 class="section-title">
+      Largest Demand Partners
+      <br> Business Experts.
+    </h2>
+    <div id="service-head">
+      <!-- box-1  -->
+      <div class="main-box">
+        <div class="icon">
+          <img src="./assets/images/service-icon-1.svg" alt="icon">
+        </div>
+        <h3>Network Solution</h3>
+        <ul>
+          <li>strategic IT planning and advisory to align technology with your business goals.</li>
+          <li>Comprehensive assessments and recommendations for optimizing your IT infrastructure.</li>
+        </ul>
+        <button class="about-btn" type="button">Read Details</button>
+      </div>
+      <!-- box-2  -->
+      <div class="main-box">
+        <div class="icon">
+          <img src="./assets/images/service 2.svg" alt="icon">
+        </div>
+        <h3>Network Solution</h3>
+        <ul>
+          <li>strategic IT planning and advisory to align technology with your business goals.</li>
+          <li>Comprehensive assessments and recommendations for optimizing your IT infrastructure.</li>
+        </ul>
+        <button class="about-btn" type="button">Read Details</button>
+      </div>
+      <!-- box-3  -->
+      <div class="main-box">
+        <div class="icon">
+          <img src="./assets/images/service-icon-3.svg" alt="icon">
+        </div>
+        <h3>Network Solution</h3>
+        <ul>
+          <li>strategic IT planning and advisory to align technology with your business goals.</li>
+          <li>Comprehensive assessments and recommendations for optimizing your IT infrastructure.</li>
+        </ul>
+        <button class="about-btn" type="button">Read Details</button>
+      </div>
+      <!-- box-4  -->
+      <div class="main-box">
+        <div class="icon">
+          <img src="./assets/images/service-icon-4.svg" alt="icon">
+        </div>
+        <h3>Network Solution</h3>
+        <ul>
+          <li>strategic IT planning and advisory to align technology with your business goals.</li>
+          <li>Comprehensive assessments and recommendations for optimizing your IT infrastructure.</li>
+        </ul>
+        <button class="about-btn" type="button">Read Details</button>
+      </div>
+    </div>
+  </section>
+
+         <!-- ============ WHY CHOOSE US SECTION START ============ -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Column: Content & Stats -->
+                <div class="col-lg-6">
+                    <div class="why-choose-content">
+                        <!-- Section Tag -->
+                        <div class="section-tag">
+                            <span class="tag-dot"></span>
+                            <span>Why Choose Us</span>
+                        </div>
+                        
+                        <!-- Main Heading -->
+                        <h2 class="section-title">
+                            Unleash Growing Smart<br>
+                            <span class="highlight">Branding Business</span>
+                        </h2>
+                        
+                        <!-- Description -->
+                        <p class="description">
+                            At binuza, we specialize in providing forward-thinking IT solutions designed to drive business growth and success. Our expert team leverages the latest technologies and industry for your any solutions.
+                        </p>
+                        
+                        <!-- Stats Section -->
+                        <div class="stats-container">
+                            <!-- Stat 1 -->
+                            <div class="stat-item">
+                                <h3 class="stat-number">
+                                    +<span class="counter" data-count="98">0</span>%
+                                </h3>
+                                <p class="stat-text">
+                                    By optimizing your website for search engines.
+                                </p>
+                            </div>
+                            
+                            <!-- Stat 2 -->
+                            <div class="stat-item">
+                                <h3 class="stat-number">
+                                    +<span class="counter" data-count="67">0</span>%
+                                </h3>
+                                <p class="stat-text">
+                                    Rise in revenue as more visitors convert into paying.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Features -->
+                <div class="col-lg-6">
+                    <div class="features-container">
+                        <!-- Feature 1 -->
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <img src="assets/images/choose1.svg" alt="Data Driven">
+                            </div>
+                            <div class="feature-content">
+                                <h3>Driven by Data Based</h3>
+                                <p>Our e-commerce solutions are designed to create seamless online shopping experiences from user-friendly website design.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Feature 2 -->
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <img src="assets/images/choose2.svg" alt="Reduce Costs">
+                            </div>
+                            <div class="feature-content">
+                                <h3>Reduce Business Costs</h3>
+                                <p>Our e-commerce solutions are designed to create seamless online shopping experiences from user-friendly website design.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Feature 3 -->
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <img src="assets/images/choose3.svg" alt="24/7 Support">
+                            </div>
+                            <div class="feature-content">
+                                <h3>24/7 Customer Support</h3>
+                                <p>Our e-commerce solutions are designed to create seamless online shopping experiences from user-friendly website design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Elements -->
+        <div class="why-choose-bg-shape shape-1">
+            <img src="assets/images/why-choose-shape-1.svg" alt="Shape">
+        </div>
+        <div class="why-choose-bg-shape shape-2">
+            <img src="assets/images/why-choose-shape-2.svg" alt="Shape">
+        </div>
+    </section>
+
+         <!-- ============ TEAM SECTION START ============ -->
+    <section class="team-section" id="team">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Column: Team List -->
+                <div class="col-lg-6">
+                    <div class="team-content">
+                        <!-- Section Header -->
+                        <div class="section-header">
+                            <span class="section-tag">Our Team</span>
+                            <h2 class="section-title">
+                                Meet With Our Expert<br>
+                                Team Members
+                            </h2>
+                        </div>
+                        
+                        <!-- Team List (Interactive) -->
+                        <div class="team-list-interactive">
+                            <!-- Member 1 -->
+                            <div class="team-member-item active" data-target="team1">
+                                <span class="member-number">1).</span>
+                                <div class="member-info">
+                                    <h4>Whitney Marie</h4>
+                                    <p>Digital Marketing</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Member 2 -->
+                            <div class="team-member-item" data-target="team2">
+                                <span class="member-number">2).</span>
+                                <div class="member-info">
+                                    <h4>Austin Dee</h4>
+                                    <p>Web Developer</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Member 3 -->
+                            <div class="team-member-item" data-target="team3">
+                                <span class="member-number">3).</span>
+                                <div class="member-info">
+                                    <h4>Haley Ryan</h4>
+                                    <p>Digital Marketing</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Member 4 -->
+                            <div class="team-member-item" data-target="team4">
+                                <span class="member-number">4).</span>
+                                <div class="member-info">
+                                    <h4>Dixie Zee</h4>
+                                    <p>Digital Marketing</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Member 5 -->
+                            <div class="team-member-item" data-target="team5">
+                                <span class="member-number">5).</span>
+                                <div class="member-info">
+                                    <h4>Whitney Marie</h4>
+                                    <p>Graphics Designer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Team Images (All hidden except active) -->
+                <div class="col-lg-6">
+                    <div class="team-images-container">
+                        <!-- Team Image 1 (Active by default) -->
+                        <div class="team-image-wrapper active" id="team1">
+                            <img src="assets/images/teamThumb2_2.jpg.jpeg" alt="Whitney Marie" class="img-fluid">
+                        </div>
+                        
+                        <!-- Team Image 2 -->
+                        <div class="team-image-wrapper" id="team2">
+                            <img src="assets/images/team 2.jpeg" alt="Austin Dee" class="img-fluid">
+                        </div>
+                        
+                        <!-- Team Image 3 -->
+                        <div class="team-image-wrapper" id="team3">
+                            <img src="assets/images/team 3.jpeg" alt="Haley Ryan" class="img-fluid">
+                        </div>
+                        
+                        <!-- Team Image 4 -->
+                        <div class="team-image-wrapper" id="team4">
+                            <img src="assets/images/team 4.jpeg" alt="Dixie Zee" class="img-fluid">
+                        </div>
+                        
+                        <!-- Team Image 5 -->
+                        <div class="team-image-wrapper" id="team5">
+                            <img src="assets/images/team 2.jpeg" alt="Whitney Marie" class="img-fluid">
+                        </div>
+                        
+                        <!-- Experience Badge -->
+                        <div class="team-experience">
+                            <div class="exp-content">
+                                <h3>15+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+         <!-- ============ VIDEO BANNER SECTION START (Corrected) ============ -->
+    <section class="video-banner-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <!-- Simple Tag -->
+                    <span class="video-tag">Why Choose Us</span>
+                    
+                    <!-- Main Heading (2 lines like Binuza) -->
+                    <h2 class="video-title">
+                        How We Transform Businesses Through<br>
+                        Expert Solutions For You
+                    </h2>
+                    
+                    <!-- Simple Video Button -->
+                    <div class="video-btn-wrapper">
+                        <a href="https://www.youtube.com/watch?v=8pKjULHzs0s" class="video-play-btn" data-video-id="8pKjULHzs0s">
+                            <i class="fas fa-play"></i>
+                        </a>
+                        <span class="video-label">Watch Our About Video</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background (just like Binuza - solid color with maybe slight gradient) -->
+        <div class="video-bg"></div>
+    </section>
+
+         <!-- ============ PORTFOLIO SECTION ============ -->
+         <section class="portfolio-section" id="portfolio">
+             <div class="container">
+                 <div class="portfolio-wrapper">
+                     <!-- Left Content -->
+                     <div class="portfolio-left">
+                         <span class="portfolio-label">Our Portfolio</span>
+                         <h2 class="portfolio-heading">Our Success Stories</h2>
+                         <p class="portfolio-text">
+                             An IT firm or MSP who keeps your IT running smoothly at all times is like a plumber who fixes your pipes — that's what they are supposed to do.
+                    </p>
+                </div>
+                
+                <!-- Right Cards -->
+                <div class="portfolio-right">
+                    <!-- Card 1 -->
+                    <div class="portfolio-card">
+                        <div class="card-image" style="background-image: url('assets/images/portfolioThumb2_1.jpg.jpeg');">
+                            <div class="card-overlay">
+                                <span class="card-tag orange">SOCIAL</span>
+                                <h3>Social Media Analysis</h3>
+                                <span class="card-arrow">↗</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="portfolio-card">
+                        <div class="card-image" style="background-image: url('assets/images/portfolioThumb2_2.jpg.jpeg');">
+                            <div class="card-overlay">
+                                <span class="card-tag blue">BRANDING</span>
+                                <h3>Brand Identity Production</h3>
+                                <span class="card-arrow">↗</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 3 (Wider card) -->
+                    <div class="portfolio-card ">
+                        <div class="card-image" style="background-image: url('assets/images/portfolioThumb2_3.jpg.jpeg');">
+                            <div class="card-overlay">
+                                <span class="card-tag green">BRANDING</span>
+                                <h3>Creative Branding Design</h3>
+                                <span class="card-arrow">↗</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+         <!-- ============ CLIENTS SECTION START ============ -->
+    <section id="clients" class="py-5">
+  <div class="container">
+    <div class="section-title">
+      <span>Our Clients Said</span>
+      <h2>What Our Client Say On Google Reviews</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"The team transformed our brand's online presence with creativity and precision. The results exceeded our expectations!"</p>
+          <img src="./assets/images/pp-2.png" alt="Client">
+          <h6>Simon Carla</h6>
+          <small>CEO of Miran</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Their dedication and skills are outstanding. Our digital presence has grown tremendously!"</p>
+          <img src="./assets/images/testimonialClient2_2.jpg.jpeg" alt="Client">
+          <h6>William Jack</h6>
+          <small>CEO of Vistan</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"A fantastic experience. Highly recommended for anyone looking to grow online!"</p>
+          <img src="./assets/images/testimonialClient2_1.jpg.jpeg" alt="Client">
+          <h6>David Smith</h6>
+          <small>Founder of Dworks</small>
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+
+         <!-- ============ FAQ SECTION START ============ -->
+    <section class="faq-section">
+  <div class="container">
+    <div class="row">
+      <!-- Left Text -->
+      <div class="col-md-5 faq-left">
+        <span style="color:#ff5a3c; font-size:14px; text-transform:uppercase;">Our FAQs</span>
+        <h2 class="mt-2 mb-3">Frequently Asked Questions About Binuza Company</h2>
+        <p>If you have more questions, feel free to reach out through our contact form or call us directly.</p>
+        <a href="#" class="btn-custom">Our Contact</a>
+        <p class="mt-3 mb-0">Call Us: <strong>+92 (300) 3333 03</strong></p>
+      </div>
+
+      <!-- Right Accordion -->
+      <div class="col-md-7">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                1. What Services Do You Offer For Marketing Agency?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We offer a full range of digital marketing services including SEO, social media, and more.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                2. Which Locations Do You Serve?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We provide global services to clients worldwide.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                3. How Can I Track My Shipment?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                You can track your shipment through our tracking portal using your order ID.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                4. What Is Your Estimated Delivery Time?
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Delivery time depends on your location but typically takes 3–7 business days.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive">
+                5. How Can I Start Business Consulting With Your Team?
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Simply contact us through the website or call us directly to schedule a consultation.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+         <!-- ============ BLOGS SECTION START ============ -->
+    <section class="blog-section" id="blog">
+  <div class="container">
+    <!-- Section Title -->
+    <div class="section-header">
+      <span class="section-tag">Our Blog & News</span>
+      <h2>Our Latest Blog Posts</h2>
+      <p>
+        An IT firm or ISP who keeps your IT running smoothly at all times is like a plumber 
+        who fixes your pipes — that's what they're supposed to do.
+      </p>
+    </div>
+
+    <!-- Blog Cards -->
+    <div class="blog-grid">
+      <!-- Blog Item 1 -->
+      <div class="blog-card">
+        <div class="blog-img">
+          <img src="./assets/images/bg-1.jpg.jpeg" alt="Blog 1">
+          <div class="blog-date">
+            <span>12</span>
+            <small>MAY</small>
+          </div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>By Admin</span>
+            <span>• 02 Comments</span>
+          </div>
+          <h3>Sordo Madaleno Creates “Overgrown Ruin” Apartment Block In Mexico</h3>
+          <p>After more than twenty years of success in the wood products industry...</p>
+          <a href="#" class="read-more">Read Details →</a>
+        </div>
+      </div>
+
+      <!-- Blog Item 2 -->
+      <div class="blog-card">
+        <div class="blog-img">
+          <img src="./assets/images/portfolioThumb2_1.jpg.jpeg" alt="Blog 2">
+          <div class="blog-date">
+            <span>12</span>
+            <small>MAY</small>
+          </div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>By Admin</span>
+            <span>• 02 Comments</span>
+          </div>
+          <h3>How To Choose The Best Freight Solution For Your Business</h3>
+          <p>After more than twenty years of success in the wood products industry...</p>
+          <a href="#" class="read-more">Read Details →</a>
+        </div>
+      </div>
+
+      <!-- Blog Item 3 -->
+      <div class="blog-card">
+        <div class="blog-img">
+          <img src="./assets/images/portfolioThumb2_3.jpg.jpeg" alt="Blog 3">
+          <div class="blog-date">
+            <span>12</span>
+            <small>MAY</small>
+          </div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>By Admin</span>
+            <span>• 02 Comments</span>
+          </div>
+          <h3>Ten Roles For Architecture Graduates Featured On Dezeen Jobs</h3>
+          <p>After more than twenty years of success in the wood products industry...</p>
+          <a href="#" class="read-more">Read Details →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+
+        <!-- Back to Top Button -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i> <!-- Using Font Awesome icon -->
+</button>
+ </main>
+         <!-- ============ FOOTER SECTION START ============ -->
+    <footer class="footer-section">
+    <div class="container">
+        <!-- Top Section: 4 Columns -->
+        <div class="row footer-top">
+            <!-- Column 1: Logo & Description -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <a href="index.html" class="footer-logo mb-3">
+                        <img src="./assets/images/white-logo.svg" alt="Binuza Logo">
+                    </a>
+                    <p class="footer-text mb-4">
+                        Our mission is to provide innovative solutions that drive growth, efficiency, and lasting success.
+                    </p>
+                    
+                    <!-- CTA Button -->
+                    <div class="footer-cta">
+                        <p class="cta-text">Like To Learn More About Our Projects And Expertise?</p>
+                        <a href="#contact" class="btn-consultation">Get Free Consultation</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="col-lg-2 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h4 class="widget-title">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">All Services</a></li>
+                        <li><a href="#support">24/7 Support</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#portfolio">Tour Places</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Column 3: About & Services -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h4 class="widget-title">About Us</h4>
+                    <ul class="footer-links mb-4">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#legal">Legal Notice</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#store">Apple Store</a></li>
+                    </ul>
+                    
+                    <h4 class="widget-title mt-4">Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#strategy">Business Strategy</a></li>
+                        <li><a href="#finance">Financial Solution</a></li>
+                        <li><a href="#marketing">Marketing Strategy</a></li>
+                        <li><a href="#consultant">Consultant Services</a></li>
+                        <li><a href="#strategy">Financial Strategy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Column 4: Latest News & Contact -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h4 class="widget-title">Latest News</h4>
+                    
+                    <!-- News Item 1 -->
+                    <div class="news-item mb-3">
+                        <span class="news-time">8 Hours ago</span>
+                        <p class="news-title">Sondo Madeleto Creates "Overgrown Ruin" Apartment</p>
+                    </div>
+                    
+                    <!-- News Item 2 -->
+                    <div class="news-item mb-4">
+                        <span class="news-time">8 Hours ago</span>
+                        <p class="news-title">How To Design A Highly Functional And Stylish Home</p>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h5 class="company-name">Contact to - Rahat Ullah</h5>
+                        <p class="contact-detail">
+                            <i class="fas fa-phone me-2"></i>
+                            +92 332 96 09 949
+                        </p>
+                        <p class="contact-detail">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:rahatullah.dev@gmail.com">rahatullah.dev@gmail.com</a>
+                        </p>
+                        <p class="contact-detail">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            Peshawar, Pakistan
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section: Copyright -->
+        <div class="footer-bottom">
+            <div class="row align-items-center">
+                <div class="col-md-12 text-center">
+                    <p class="copyright-text">
+                       &copy; 2026- Rahat Ullah -  Binuza Business Consulting / All rights reserved
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </footer>
+    <!-- ============ JS LINKS ============ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+
+
+</body>
+</html>
